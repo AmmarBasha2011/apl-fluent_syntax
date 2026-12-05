@@ -1,0 +1,20 @@
+{
+  "name": "fluent_syntax",
+  "package": "fluent.syntax",
+  "version": "1.0.0",
+  "title": "مكتبة fluent_syntax — مكتبة fluent للغة APL للغة APL",
+  "description": "مكتبة fluent للغة APL. كلمات عربية للغة APL تلف حزمة fluent.",
+  "entry": "fluent_syntax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fluent.syntax"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fluent_syntax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fluent_syntax"
+}
